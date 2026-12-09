@@ -1,1 +1,1 @@
-FC = pixhawk_2.4.8
+FC = cube_orange
